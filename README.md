@@ -1,0 +1,1 @@
+[![BONYEZA HAPA KUFUNGUA & KUDOWNLOAD](https://img.shields.io/badge/BONYEZA%20HAPA-IFUNGUKEE%20%26%20DOWNLOAD-28a745?style=for-the-badge)](https://github.com/georgemasele5777/Kanadi-Secondary-School/blob/main/Kanadi_Secondary_School_Website_Project_Plan%20(version%201).xlsb.xlsx)
